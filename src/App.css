@@ -1,0 +1,12 @@
+/* App-level styles */
+#root {
+  width: 100%;
+}
+
+.section-loader {
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-black);
+}

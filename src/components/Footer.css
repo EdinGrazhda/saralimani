@@ -1,0 +1,124 @@
+.footer {
+  padding: 4rem 0 0;
+  background: var(--color-black-deep);
+  border-top: 1px solid var(--color-charcoal);
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+}
+
+.footer__logo {
+  height: 150px;
+  width: auto;
+  margin-bottom: 1rem;
+}
+
+.footer__tagline {
+  font-size: 0.85rem;
+  color: var(--color-gray);
+  max-width: 280px;
+  line-height: 1.7;
+}
+
+.footer__links h4,
+.footer__social h4 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-white);
+  margin-bottom: 1.2rem;
+}
+
+.footer__links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer__links a {
+  font-size: 0.85rem;
+  color: var(--color-gray-light);
+  transition: color var(--transition-fast);
+}
+
+.footer__links a:hover {
+  color: var(--color-gold);
+}
+
+.footer__social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer__social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--color-charcoal-light);
+  color: var(--color-gray-light);
+  transition: all var(--transition-fast);
+}
+
+.footer__social-links a:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+  transform: translateY(-2px);
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--color-charcoal);
+}
+
+.footer__bottom p {
+  font-size: 0.78rem;
+  color: var(--color-gray);
+}
+
+.footer__top-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--color-charcoal-light) !important;
+  color: var(--color-gray-light);
+  transition: all var(--transition-fast);
+}
+
+.footer__top-btn:hover {
+  border-color: var(--color-gold) !important;
+  color: var(--color-gold);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .footer__tagline {
+    max-width: 100%;
+  }
+
+  .footer__social-links {
+    justify-content: center;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}
